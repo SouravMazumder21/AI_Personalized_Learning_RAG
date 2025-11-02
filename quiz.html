@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz | AI Learning</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">AI Learning</div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="quiz.html">Quiz</a>
+    </nav>
+  </header>
+
+  <main class="centered">
+    <div class="card">
+      <h2>Adaptive Quiz (Demo)</h2>
+      <div id="quizContainer">
+        <p id="questionText">Loading question...</p>
+        <div id="choices"></div>
+        <div class="row">
+          <button id="nextBtn" class="btn">Next</button>
+        </div>
+        <p id="score" style="margin-top:10px;"></p>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/quiz.js"></script>
+</body>
+</html>

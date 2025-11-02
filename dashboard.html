@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard | AI Learning</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">AI Learning</div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="progress.html">Progress</a>
+    </nav>
+  </header>
+
+  <main class="dashboard-grid">
+    <aside class="sidebar">
+      <div class="profile">
+        <img src="assets/avatar.png" alt="avatar" />
+        <h3>Sourav</h3>
+        <p>Computer Science Student</p>
+      </div>
+
+      <ul class="menu">
+        <li><a href="#">Overview</a></li>
+        <li><a href="quiz.html">Practice</a></li>
+        <li><a href="progress.html">Progress</a></li>
+        <li><a href="#">Settings</a></li>
+      </ul>
+    </aside>
+
+    <section class="main-panel">
+      <div class="panel cards">
+        <div class="card">
+          <h4>Today's Focus</h4>
+          <p>Breadth-First Search (BFS) — Visual walkthrough</p>
+          <div class="chip">Visual</div>
+        </div>
+
+        <div class="card">
+          <h4>Emotion Status</h4>
+          <p id="emotionText">Detected: Calm 😊</p>
+          <button class="btn" id="motivateBtn">Get Motivation</button>
+          <button class="btn ghost" id="simulateFrustration">Simulate Frustration</button>
+        </div>
+
+        <div class="card">
+          <h4>Quick Quiz</h4>
+          <p>Short adaptive quiz recommended based on your recent activity.</p>
+          <a class="btn" href="quiz.html">Start Quiz</a>
+        </div>
+      </div>
+
+      <div class="panel chart-panel">
+        <h3>Progress Overview</h3>
+        <canvas id="progressChart" width="600" height="300"></canvas>
+      </div>
+
+      <div class="panel recommendations">
+        <h3>Personalized Recommendations</h3>
+        <ul id="recoList">
+          <li>Review: Graph basics (prerequisite)</li>
+          <li>Watch: Visual BFS walkthrough</li>
+          <li>Practice: Queue implementation exercise</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/chart.js"></script>
+</body>
+</html>

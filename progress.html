@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Progress | AI Learning</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">AI Learning</div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="progress.html">Progress</a>
+    </nav>
+  </header>
+
+  <main class="centered">
+    <div class="card wide">
+      <h2>Detailed Progress Analytics</h2>
+      <canvas id="detailedChart" width="900" height="350"></canvas>
+      <p style="margin-top:12px;">This is a frontend demo of analytics. Replace with real API data when backend is ready.</p>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+    const ctx = document.getElementById('detailedChart');
+    if (ctx) {
+      new Chart(ctx, {
+        type: 'line',
+        data: {
+          labels: ['Week 1','Week 2','Week 3','Week 4','Week 5','Week 6'],
+          datasets: [{
+            label: 'Mastery (%)',
+            data: [20, 35, 45, 60, 68, 75],
+            tension: 0.3,
+            fill: false,
+          }]
+        }
+      });
+    }
+  </script>
+</body>
+</html>

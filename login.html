@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login | AI Learning</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">AI Learning</div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="centered">
+    <div class="card small">
+      <h2>Student Login (demo)</h2>
+      <form id="loginForm">
+        <label>Email</label>
+        <input id="email" type="email" placeholder="you@example.com" required />
+        <label>Password</label>
+        <input id="password" type="password" placeholder="password" required />
+        <div class="row">
+          <button type="submit" class="btn">Login</button>
+          <button type="button" class="btn ghost" onclick="window.location.href='dashboard.html'">Skip (Demo)</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 — Demo</p>
+  </footer>
+
+  <script>
+    document.getElementById('loginForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      // demo login - just go to dashboard
+      window.location.href = 'dashboard.html';
+    });
+  </script>
+</body>
+</html>
